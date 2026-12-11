@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-10T13:24:53.179Z",
+  "updatedAt": "2026-12-11T08:57:29.146Z",
   "readings": {
     "fearGreed": 5,
     "fearGreedLabel": "Extreme Fear",
-    "btc": 48468,
-    "eth": 1477.49,
-    "sol": 60.24,
-    "btcMA50": 66754,
-    "cpiYoY": 4.1,
+    "btc": 46528,
+    "eth": 1440.73,
+    "sol": 56.79,
+    "btcMA50": 65988,
+    "cpiYoY": 3.7,
     "fedRate": 3.88,
     "dollarIndex": 124.6,
-    "usdmxn": 19.759,
+    "usdmxn": 19.8703,
     "banxicoRate": 6.25
   },
   "auto": {
     "senti": "miedo",
     "tend": "baja",
-    "infla": "estable",
+    "infla": "baja",
     "fed": "sube",
     "dxy": "fuerte",
     "mxn": "debil",
@@ -24,7 +24,7 @@
   },
   "state": {
     "fed": "sube",
-    "infla": "estable",
+    "infla": "baja",
     "dxy": "fuerte",
     "geo": "bajo",
     "senti": "miedo",
@@ -36,7 +36,7 @@
   },
   "markets": {
     "CR": {
-      "score": -4.2,
+      "score": -3.2,
       "risk": 4.6,
       "drivers": [
         {
@@ -46,6 +46,10 @@
         {
           "label": "Fortaleza del dólar (DXY)",
           "w": -1.5
+        },
+        {
+          "label": "Inflación en EE.UU.",
+          "w": 1
         },
         {
           "label": "Tendencia técnica del mercado",
@@ -61,16 +65,20 @@
         }
       ],
       "signal": "VENTA",
-      "conv": 70,
+      "conv": 53,
       "riskLevel": "ALTO"
     },
     "US": {
-      "score": -2.5,
+      "score": -1,
       "risk": 3.5999999999999996,
       "drivers": [
         {
           "label": "Política monetaria de la Fed",
           "w": -2
+        },
+        {
+          "label": "Inflación en EE.UU.",
+          "w": 1.5
         },
         {
           "label": "Tendencia técnica del mercado",
@@ -89,12 +97,12 @@
           "w": 0.5
         }
       ],
-      "signal": "VENTA",
-      "conv": 42,
+      "signal": "ESPERA",
+      "conv": 17,
       "riskLevel": "ALTO"
     },
     "MX": {
-      "score": -3.7,
+      "score": -2.7,
       "risk": 4.4,
       "drivers": [
         {
@@ -114,6 +122,10 @@
           "w": -1.5
         },
         {
+          "label": "Inflación en EE.UU.",
+          "w": 1
+        },
+        {
           "label": "Tendencia técnica del mercado",
           "w": -1
         },
@@ -127,7 +139,7 @@
         }
       ],
       "signal": "VENTA",
-      "conv": 62,
+      "conv": 45,
       "riskLevel": "ALTO"
     }
   },
