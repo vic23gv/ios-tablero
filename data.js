@@ -1,12 +1,12 @@
 window.IOS_DATA = {
-  "updatedAt": "2026-12-17T04:55:55.926Z",
+  "updatedAt": "2026-12-17T12:31:42.659Z",
   "readings": {
     "fearGreed": 8,
     "fearGreedLabel": "Extreme Fear",
-    "btc": 45020,
-    "eth": 1396.75,
-    "sol": 55.52,
-    "btcMA50": 61879,
+    "btc": 45762,
+    "eth": 1440.4,
+    "sol": 56.97,
+    "btcMA50": 61894,
     "cpiYoY": 3.7,
     "fedRate": 3.88,
     "dollarIndex": 125.2,
