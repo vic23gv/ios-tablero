@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T04:42:11.059Z",
+  "updatedAt": "2026-12-27T12:46:31.099Z",
   "readings": {
     "fearGreed": 16,
     "fearGreedLabel": "Extreme Fear",
-    "btc": 49222,
-    "eth": 1577.26,
-    "sol": 59.85,
-    "btcMA50": 55959,
+    "btc": 49803,
+    "eth": 1592.56,
+    "sol": 60.4,
+    "btcMA50": 55970,
     "cpiYoY": 3.7,
     "fedRate": 3.88,
     "dollarIndex": 125.9,
