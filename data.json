@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-30T13:46:38.146Z",
+  "updatedAt": "2026-12-30T23:20:16.728Z",
   "readings": {
     "fearGreed": 10,
     "fearGreedLabel": "Extreme Fear",
-    "btc": 48636,
-    "eth": 1575.38,
-    "sol": 60.27,
-    "btcMA50": 54388,
+    "btc": 49817,
+    "eth": 1584.97,
+    "sol": 60.08,
+    "btcMA50": 54410,
     "cpiYoY": 3.7,
     "fedRate": 3.88,
     "dollarIndex": 125.4,
-    "usdmxn": 19.8885,
+    "usdmxn": 20.0067,
     "banxicoRate": 6.25
   },
   "auto": {
@@ -19,7 +19,7 @@
     "infla": "baja",
     "fed": "sube",
     "dxy": "fuerte",
-    "mxn": "estable",
+    "mxn": "debil",
     "banxico": "baja"
   },
   "state": {
@@ -30,7 +30,7 @@
     "senti": "miedo",
     "tend": "baja",
     "banxico": "baja",
-    "mxn": "estable",
+    "mxn": "debil",
     "regcripto": "neutral",
     "results": "linea"
   },
@@ -102,8 +102,8 @@
       "riskLevel": "ALTO"
     },
     "MX": {
-      "score": -1.2000000000000002,
-      "risk": 3.9,
+      "score": -2.7,
+      "risk": 4.4,
       "drivers": [
         {
           "label": "Fortaleza del dólar (DXY)",
@@ -116,6 +116,10 @@
         {
           "label": "Banxico — tasa en México",
           "w": 1.5
+        },
+        {
+          "label": "Peso mexicano (MXN)",
+          "w": -1.5
         },
         {
           "label": "Inflación en EE.UU.",
@@ -134,8 +138,8 @@
           "w": 0.3
         }
       ],
-      "signal": "ESPERA",
-      "conv": 20,
+      "signal": "VENTA",
+      "conv": 45,
       "riskLevel": "ALTO"
     }
   },
